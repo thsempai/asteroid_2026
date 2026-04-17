@@ -125,7 +125,7 @@ class Spaceship(SpaceObject):
 
         bullet_position = self.position[0] + decal_x, self.position[1] + decal_y
         
-        bullet_velocity = 300 + sqrt(self.speed[0]**2 + self.speed[1]**2) 
+        bullet_velocity = 650 + sqrt(self.speed[0]**2 + self.speed[1]**2) 
 
         speed_x = cos(angle) * bullet_velocity
         speed_y = sin(angle) * bullet_velocity
