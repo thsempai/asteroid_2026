@@ -3,7 +3,7 @@ from pyglet.window import key as keyboard
 from math import sin, cos, radians, sqrt
 from random import randint, choice
 
-RESOLUTION = 800, 600
+RESOLUTION = 1600, 900
 
 class SpaceObject(Sprite):
 
@@ -58,7 +58,7 @@ class Asteroid(SpaceObject):
     def destroy(self):
         super().destroy()
         if self.level > 1:
-            for _ in range(5):
+            for _ in range(10):
                 sx = randint(30, 70) * choice([1, -1])
                 sy = randint(30, 70) * choice([1, -1])
                 speed = sx, sy
