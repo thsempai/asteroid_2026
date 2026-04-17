@@ -38,9 +38,12 @@ class Asteroid(SpaceObject):
 
     def __init__(self, position, speed, rotation_speed, level=3):
         self.level = level
-        image = "assets/asteroid128.png"
-        anchor = (64, 64)
-        if self.level == 2:
+        image = "assets/asteroid256.png"
+        anchor = (128, 128)
+        if self.level == 3:
+            image = "assets/asteroid128.png"
+            anchor = (64, 64)
+        elif self.level == 2:
             image = "assets/asteroid64.png"
             anchor = (32, 32)
         elif self.level == 1:
