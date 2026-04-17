@@ -24,7 +24,7 @@ for _ in range(9):
     
 
     sx = randint(30, 700) * choice([1, -1])
-    sy = randint(30, 700) * choice([1, -1])
+    sy = randint(30, 700) * choice([1, -6])
     speed = sx, sy
     rotation_speed = randint(-50, 50)
     asteroid = Asteroid(asteroid_position, speed, rotation_speed)
