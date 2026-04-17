@@ -110,7 +110,7 @@ class Spaceship(SpaceObject):
         if self.invincibility == True:
             self.chrono += dt
             if self.chrono >= 4.:
-                self.opacity = 125
+                self.opacity = 200
                 self.invincibility = False
                 self.chrono = 0.  
 
