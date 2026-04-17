@@ -80,7 +80,7 @@ class Spaceship(SpaceObject):
 
 
     def on_key_press(self, key, _):
-        if key == keyboard.RIGHT:
+        if key == keyboard.UP:
             self.rotation_speed = 360
         elif key == keyboard.LEFT:
             self.rotation_speed = -360

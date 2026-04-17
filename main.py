@@ -7,7 +7,7 @@ from random import randint, choice
 
 init(RESOLUTION, "Asteroid")
 
-spaceship = Spaceship((400, 300))
+spaceship = Spaceship((800, 450))
 
 main_layer = Layer()
 main_layer.add(spaceship)
