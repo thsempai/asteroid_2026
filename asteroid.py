@@ -74,9 +74,9 @@ class Spaceship(SpaceObject):
     def __init__(self, position):
         super().__init__("assets/ship.png", position, (32, 64))
         self.engine_on = False
-        self.acceleration = 250  # pixels/secondes / secondes
-        self.invincibility = False
-        self.chrono = 0.
+        self.acceleration = 560  # pixels/secondes / secondes
+        self.invincibility = True
+        self.chrono = 5.
 
 
     def on_key_press(self, key, _):
